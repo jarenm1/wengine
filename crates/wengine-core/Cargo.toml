@@ -1,0 +1,16 @@
+[package]
+name = "wengine-core"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+env_logger = "0.11.3"
+log = "0.4.22"
+pollster = "0.3.0"
+wengine-render = { path = "../wengine-render" }
+wengine-window = { path = "../wengine-window" }
+winit = "0.30.12"
+wengine-ecs = { path = "../wengine-ecs" }

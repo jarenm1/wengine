@@ -1,0 +1,8 @@
+[package]
+name = "wengine-ecs"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+wengine-ecs-derive = { path = "../wengine-ecs-derive" }
+variadics = "0.0.9"
